@@ -23,3 +23,7 @@ int main()
 }
 
 ```
+> ## The Semicolon     ;
+```Cpp
+/*Instruction*/ ;
+```
