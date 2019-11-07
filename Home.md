@@ -27,3 +27,10 @@ int main()
 ```Cpp
 /*Instruction*/ ;
 ```
+The semicolon is an instruction terminator. Divides logical entities. An end of line is not a terminator.
+
+> ## Comments
+```Cpp
+// For single line Comments.
+/*  For tagging comments.   */ 
+```
