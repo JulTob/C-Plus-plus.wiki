@@ -106,3 +106,104 @@ bool is_ok( Xfstream X_file){
 `is_open` is a method of the stream variable that checks if there’s a communication channel open.
 
 fail is a method that checks a flag that can be set from a number of reasons that include no permissions or end of file.
+
+
+
+
+
+
+
+
+
+
+# Write in File
+
+We can easily insert text into a file with an open channel.
+```cpp
+output_file << “In text”;
+duplex_file << “In text”;
+```
+
+
+
+# Copy File
+We can easily insert text into a file with an open channel. As seen in this code example.
+```cpp
+char line[80];
+while( file.getline( line, 80)) // Copy the file
+{                               // to standard
+cout << line << endl;           // output.
+}
+```
+
+
+
+
+
+
+# End Of File
+The character End Of File sometimes gives problems with files in some operating systems. 
+That’s why there’s a method to check if we are at an End Of File.
+```cpp
+bool is_EOF( Xfstream X_file){  //EOF: End Of File
+   return X_file.eof();        //
+}
+```
+The end of a file can also rise an error.
+
+
+
+
+
+
+
+# Close File
+**Always** remember to close the communication channel stream with the Stored File in Disk Memory.
+```cpp
+XXX_file.close()
+```
+It is worth mentioning that the stream variable keeps existing. It can be reused.
+
+
+
+
+
+
+
+
+
+# Something went wrong
+To control errors, because you should, there’s an emergency global function that closes all stream channels.
+```cpp
+exit();
+exit(0); //Similar to return 0
+exit(n); //Similar to return n
+```
+
+
+
+
+
+
+
+
+# Transfer Data
+The ostream method `read()` transfers n bytes from a file to a memory buffer.
+```cpp
+istream& read( char *buffer, int n);
+```
+The ostream method `write()` transfers n bytes from memory to a file.
+```cpp
+ostream& write( const char *buffer, int n);
+```
+
+
+
+
+
+
+
+
+# Storing Objects
+Objects are created and destroyed as determined by the scope. But there’s a way to make them “permanent” storing them in a persistent file.
+
