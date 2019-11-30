@@ -27,3 +27,31 @@ The calls can be done in two ways:
 # Modulation and Headers
 
 C++ allows many modulation features. 
+
+
+# **`main.cpp`**
+```cpp
+
+//* Preprocessor Directives *//
+#include "main.hpp"
+
+//What to do
+
+
+//* Main Function *//
+int main() {
+  //* code *//
+  cout << "\n \n"<< "Header Files" << "\n \n";
+
+
+  return 0;
+}
+```
+# **`main.hpp`**
+```cpp
+//* THIS IS A HEADER FILE*//
+//Is the HOW to do
+
+#include <iostream>
+using namespace std;
+```
