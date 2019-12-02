@@ -3,7 +3,7 @@
 
 ## Introduction
 
-C++ is a Compiled, middle-level,  weakly _but reinforced_, static , general purpose, case sensitive,  **unsafe**, manifest/inferred typed, statically typed/dynamically checked, _Flexible_ Language, Openly _Standardized_ by ISO. It’s portable, compatible _most of the time_ with C, and **well supported**. It is also usually remarked as the main Object Oriented Language, along with Java.   
+C++ is a Compiled, middle-level,  weakly _but reinforced_, static , general purpose, case sensitive,  **unsafe**, manifest/inferred typed, statically typed/dynamically checked, _Flexible_ Language, Openly _Standardized_ by ISO. It’s portable, compatible _most of the time_ with C, and **well supported**. It is also usually remarked as the main **Object Oriented** Language, along with Java.   
 
 This guide is concerned with how C++ implements certain concepts, but not in explaining these concepts. It also provides guides for coders. Other documentation can be found about the theory used.  
 
@@ -23,11 +23,20 @@ int main()
 }
 
 ```
+
+
+
+
 > ## The Semicolon     ;
 ```Cpp
 /*Instruction*/ ;
 ```
-The semicolon is an instruction terminator. Divides logical entities. An end of line is not a terminator.
+The semicolon is an instruction terminator. Divides logical entities. An _end of line_ is not a terminator.
+
+
+
+
+
 
 > ## Comments
 ```Cpp
