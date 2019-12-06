@@ -20,3 +20,8 @@ argv: Array of char pointers.
     argc-1 : Last argument
     argc: is the NULL pointer
 ```
+You can actually rename them at will, actually. 
+### Environment
+Some Operating Systems allow a third parameter to access environment strings.
+
+
