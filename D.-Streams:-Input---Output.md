@@ -3,11 +3,12 @@
 
 ## IoStream
 
-The Library `IOStream` defines:
-`cin` is the standard input object (keyboard buffer)
-`cout` is the standard output object (console)
-`cerr` the un-buffered standard error stream
-`clog` the buffered standard error stream.
+The Library `IOStream` defines:  
+`cin` is the standard input object (keyboard buffer)  
+`cout` is the standard output object (console)  
+`cerr` the un-buffered standard error stream  
+`clog` the buffered standard error stream.  
+
 It needs of the header:
 
 ```cpp
