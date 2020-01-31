@@ -1,111 +1,36 @@
-# Arithmetic
-
-```cpp
-+
-plus 
-
--
-minus
 
 
-*
-multiplication
+| operator | use | Just as |
+|----------|-----|---------|
+| **Arithmetic**| 
+| + | plus 
+| - | minus
+| * | multiplication
+| / | division
+| % | modulus, reminder
+| += |   x += y  | x = x + y
+| -= |   x -= y  |  x = x - y
+| ++ | x++  ++x  | x = x + 1 //after execution   x = x + 1 //before execution
+| -- | x-- | x = x - 1
+| *= | x *= y | x = x * y
+| /= | x /= y | x = x / y
+| %= | x %= y | x = x % y
+| >>= |
+| <<= |
+| &=
+| ^=
+| \|=
+|  **Logic** |
+| == | Equal to
+| != | Not equal to 
+| < | Less than 
+| > | Greater than 
+| <= | Less than or equal to 
+| >= | Greater than or equal to
+| ! | Not
+| && | And
+| \|\| | Or
 
-
-/
-division
-
-
-%
-modulus, reminder
-
-
-
-
-+=
- x += y
- x = x + y
-
-
--=
- x -= y
- x = x - y
-
-
-++
- x++
- ++x
- x = x + 1 //after execution
- x = x + 1 //before execution
-
-
---
- x--
- x = x - 1
-
-
-*=
- x *= y
- x = x * y
-
-
-/=
- x /= y
- x = x / y
-
-
-%=
- x %= y
- x = x % y
-
->>=
-<<=
-&=
-^=
-|=
-
-```
-
-# Logic
-```cpp
-
-==
-Equal to
-
-
-!=
-Not equal to 
-
-
-<
-Less than 
-
-
->
-Greater than 
-
-
-<=
-Less than or equal to 
-
-
->=
-Greater than or equal to
-
-
-!
-Not
-
-
-&&
-And
-
-
-||
-Or
-
-
-```
 
 All the double operands are shortcircuited. && is an AND THEN and || is OR THEN. & is AND and | is OR.
 
