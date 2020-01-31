@@ -24,7 +24,7 @@ This file declares services useful for performing formatted I/O with so-called p
 #include <iomanip>
 ```
 
-##  >> and <<
+##  `>>` and `<<`
 
 The operators for bit shifting (did you notice?) are overwritten in the iostream library. They actually return a reference to an object. The resolution is left to right.
 
