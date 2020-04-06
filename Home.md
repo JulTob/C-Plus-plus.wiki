@@ -11,18 +11,15 @@ C++ **`source code`** (text) is converted by the **Compiler** into _Machine Code
 
 The basic unit of a C++ program is a **statement**.  
 
-`helloworld.cpp`
-```Cpp
-#include <iostream>
-
-
-int main()
-{
-   std::cout << "Hello, world!\n";
-   return 0;
-}
-
-```
+> `helloworld.cpp`
+> ```Cpp
+> #include <iostream>
+> int main()
+> {
+>    std::cout << "Hello, world!\n";
+>    return 0;
+> }
+> ```
 
 
 
