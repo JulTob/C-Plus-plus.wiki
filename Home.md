@@ -1,6 +1,24 @@
 # C++
 > # Guide
 
+Programming is the design (planning & structure) and implementation (running)
+
+## Program:
+Sequence of instructions, an algorithm, to accomplish a task.
+
+## Algorithm:
+* Ordered
+* Unambiguous (precise)
+* Produce desired results
+* Repeatable 
+
+## ProgrammingLanguages
+* Provide syntax rules
+* Keywords
+* Grammar rules (symbols and spacing) 
+* Structure
+* Built in functions 
+
 ## Introduction
 
 C++ is a Compiled, middle-level,  weakly _but reinforced_, static , general purpose, case sensitive,  **unsafe**, manifest/inferred typed, statically typed/dynamically checked, _Flexible_ Language, Openly _Standardized_ by ISO. It’s portable, compatible _most of the time_ with C, and **well supported**. It is also usually remarked as the main **Object Oriented** Language, along with Java.   
