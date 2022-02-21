@@ -79,3 +79,18 @@ Hello John Doe
 
 
 ***
+
+# Numeric inputs
+This process also works for numbers
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+   int yourNumber
+   cout << "Enter a number: ";
+   cin >> yourNumber;
+   cout << "Your number is. " << yourNumber << "\n";
+}
+
+```
