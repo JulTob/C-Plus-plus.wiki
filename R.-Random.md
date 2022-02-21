@@ -3,7 +3,7 @@
 #include <cstdlib>
 ```
 # Seeding
-
+You MUST seed before calling Rand
 ```cpp
 void srand(int seed);
 
