@@ -28,6 +28,11 @@ int main(){
    strcpy( str3, str1);
    cout << "strcpy( str3, str1) : " << str3 << endl;
 
+   // Compare strings
+   if( str1 == str3 ) {
+      cout << str1;
+   }
+
    // concatenates str1 and str2
    strcat( str1, str2);
    cout << "strcat( str1, str2): " << str1 << endl;
