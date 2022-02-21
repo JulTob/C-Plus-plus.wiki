@@ -43,3 +43,14 @@ int main() {
 ```cpp
  cout << user_name + " " + surname;
 ```
+
+# Read Line
+```cpp
+end_at = "\n";
+getline(cin, name, end_at);
+```
+reeds until a specific character.
+```cpp
+end_at = ",";
+getline(cin, name, end_at);
+```
